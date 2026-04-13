@@ -1,0 +1,14 @@
+# Sample directed graph (edge list format)
+# Each line: source_page  destination_page
+# Lines starting with '#' are comments (strip before use)
+
+1 2
+1 3
+2 3
+3 1
+4 1
+4 3
+5 4
+5 2
+2 1
+3 4
